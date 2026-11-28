@@ -38,7 +38,7 @@ SECRET_KEY = 'django-insecure--4^j2f*1dro3t)6g!0p!trx6l-o2ekduvdp9@qf@ado_k@+m^4
 DEBUG = os.environ.get('DEBUG', 'False') == 'True'
 
 ALLOWED_HOSTS = [
-    "web-production-d7f28a.up.railway.app",
+    "django-production-aa4fa87f.up.railway.app",
     "127.0.0.1",
     "localhost",
     ".vercel.app",
@@ -50,7 +50,7 @@ ALLOWED_HOSTS = [
 ]
 
 CSRF_TRUSTED_ORIGINS = [
-    "https://web-production-d7f28a.up.railway.app",
+    "https://django-production-aa4fa87f.up.railway.app",
     "https://react-1z36-lm1r8qm7u-sabaasandhus-projects.vercel.app",
     "https://react-1z36.vercel.app",
     "https://www.sabanosh.store",   
@@ -134,7 +134,6 @@ WSGI_APPLICATION = 'server.wsgi.application'
 #     )
 # }
 
-# Yeh nayi settings add karein (Hardcoded Neon URL)
 DATABASES = {
     'default': {
         'ENGINE': 'django.db.backends.postgresql',
